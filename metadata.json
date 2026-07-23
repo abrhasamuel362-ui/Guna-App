@@ -1,0 +1,6 @@
+{
+  "name": "GUNA",
+  "description": "GUNA Platform - Global Micro-Tasking, Secure Payment Processing, User Authentication & Admin Management Studio",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
